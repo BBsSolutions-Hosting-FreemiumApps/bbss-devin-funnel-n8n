@@ -1,6 +1,7 @@
 import { createServer } from 'node:http';
 import { readFile } from 'node:fs/promises';
 import { isIP } from 'node:net';
+import { loadEnvFile } from 'node:process';
 import { pathToFileURL } from 'node:url';
 
 const files = {
@@ -150,6 +151,8 @@ export function createApp({ upstream, webhookToken, trustedProxyHops = 0, fetche
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+  try { loadEnvFile(); }
+  catch (error) { if (error.code !== 'ENOENT') throw error; }
   const webhookToken = process.env.N8N_WEBHOOK_AUTH_TOKEN;
   let upstream;
   try { upstream = new URL(process.env.N8N_WEBHOOK_URL); }
