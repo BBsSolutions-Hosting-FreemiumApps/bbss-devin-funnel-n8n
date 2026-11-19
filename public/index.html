@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="De PR-intake van Signaal voor B2B-adviesbureaus. Ontdek welk verhaal, welke kanalen en welke eerste stappen passen bij jouw bureau.">
+  <meta name="theme-color" content="#171526">
+  <title>Signaal — PR & marketing voor B2B-adviesbureaus</title>
+  <link rel="icon" href="/signaal.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/intake.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#intake">Naar het intakeformulier</a>
+  <header class="header shell">
+    <a href="/" class="brand" aria-label="Signaal, startpagina">
+      <img src="/signaal.svg" width="34" height="34" alt="">
+      <span>signaal<span class="brand-dot">.</span></span>
+    </a>
+    <a class="nav-link" href="#aanpak">Zo werkt het <span aria-hidden="true">↘</span></a>
+  </header>
+
+  <main>
+    <div class="hero shell">
+      <section class="intro" aria-labelledby="headline">
+        <p class="overline"><span class="overline-line"></span> PR &amp; marketing voor B2B-adviesbureaus</p>
+        <h1 id="headline">Maak je expertise <em>hoorbaar.</em></h1>
+        <p class="intro-copy">Je bureau heeft iets te zeggen. Wij vertalen je expertise naar een verhaal dat opvalt bij beslissers, met een PR- en marketingaanpak die je meteen kunt gebruiken.</p>
+        <a class="hero-link" href="#intake">Start je PR-intake <span aria-hidden="true">↓</span></a>
+
+        <figure class="signal" aria-hidden="true">
+          <svg viewBox="0 0 540 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+                <path d="M24 0H0V24" stroke="#b3a5ff" stroke-opacity=".15"/>
+              </pattern>
+            </defs>
+            <path d="M0 0h540v240H0z" fill="url(#grid)"/>
+            <path d="M0 144h540M264 0v240" stroke="#b3a5ff" stroke-opacity=".18" stroke-dasharray="4 6"/>
+            <g stroke="#b3a5ff">
+              <circle cx="264" cy="142" r="90" opacity=".2"/>
+              <circle cx="264" cy="142" r="70" opacity=".36"/>
+              <circle cx="264" cy="142" r="50" opacity=".57"/>
+              <circle cx="264" cy="142" r="29" opacity=".82"/>
+            </g>
+            <path d="M21 144h105l20-19 21 19h35l21-27 25 58 18-70 22 39h55l22-15 18 15h135" stroke="#c8baff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <g fill="#c8baff">
+              <circle cx="21" cy="144" r="4"/><circle cx="518" cy="144" r="4"/>
+              <circle cx="314" cy="92" r="4"/><circle cx="233" cy="57" r="3"/>
+            </g>
+            <path d="M418 32v14m-7-7h14M89 191v12m-6-6h12" stroke="#b3a5ff" opacity=".72"/>
+          </svg>
+          <figcaption><span>FIG. 01</span><span>VAN EXPERTISE NAAR BEREIK</span></figcaption>
+        </figure>
+      </section>
+
+      <section class="intake" id="intake" aria-labelledby="intake-title">
+        <p class="card-kicker"><span aria-hidden="true">✳</span> Persoonlijke PR-intake</p>
+        <h2 id="intake-title">Waar wil je om bekendstaan?</h2>
+        <p class="intake-copy">Vertel ons over je bureau en je grootste uitdaging. We nemen contact op over een aanpak die bij je past.</p>
+        <noscript><p class="status">Zet JavaScript aan om de intake te versturen.</p></noscript>
+        <form id="lead-form" method="post" action="/api/intake" aria-describedby="privacy">
+          <div class="field-grid">
+            <div class="field">
+              <label for="name">Naam</label>
+              <input id="name" name="name" autocomplete="name" placeholder="Sam de Vries" minlength="2" maxlength="100" required>
+            </div>
+            <div class="field">
+              <label for="company">Bedrijfsnaam</label>
+              <input id="company" name="company" autocomplete="organization" placeholder="Jouw adviesbureau" minlength="2" maxlength="150" required>
+            </div>
+          </div>
+          <div class="field">
+            <label for="email">Zakelijk e-mailadres</label>
+            <input type="email" id="email" name="email" autocomplete="email" placeholder="sam@jouwbedrijf.nl" maxlength="254" required>
+          </div>
+          <div class="field">
+            <label for="website">Website-URL</label>
+            <input id="website" name="website" inputmode="url" autocomplete="url" placeholder="https://jouwbedrijf.nl" maxlength="500" required>
+          </div>
+          <div class="field">
+            <label for="challenge">Wat is je grootste PR- of marketinguitdaging?</label>
+            <textarea id="challenge" name="challenge" rows="3" minlength="15" maxlength="2000" placeholder="Bijvoorbeeld: we lanceren een nieuwe dienst en willen in beeld komen bij inkopers." required></textarea>
+          </div>
+          <div class="trap" aria-hidden="true" inert><label for="reference">Referentie</label><input id="reference" name="reference" autocomplete="off" tabindex="-1"></div>
+          <button type="submit" id="submit">Verstuur mijn intake <span aria-hidden="true">↗</span></button>
+          <p class="privacy" id="privacy">We gebruiken je gegevens voor deze intake en opvolging. Mistral helpt bij de analyse en we ontvangen je aanvraag intern via Telegram. Deel geen gevoelige informatie.</p>
+        </form>
+        <p class="status" id="status" role="status" aria-live="polite" tabindex="-1"></p>
+      </section>
+    </div>
+
+    <section class="approach" id="aanpak" aria-labelledby="approach-title">
+      <div class="shell">
+        <p class="overline"><span class="overline-line"></span> De aanpak</p>
+        <h2 id="approach-title">Van intake naar PR-plan.</h2>
+        <ol class="steps">
+          <li><span class="step-number">01</span><h3>Deel je uitdaging</h3><p>Vertel ons waar je bureau staat en wat je wilt bereiken.</p></li>
+          <li><span class="step-number">02</span><h3>Vind je invalshoek</h3><p>We bekijken welk verhaal en welke kanalen kansrijk zijn voor jouw doelgroep.</p></li>
+          <li><span class="step-number">03</span><h3>Bespreek je eerste stap</h3><p>We nemen contact op over acties waarmee je de komende maand kunt beginnen.</p></li>
+        </ol>
+      </div>
+    </section>
+  </main>
+  <footer class="footer shell">
+    <a href="/" class="brand" aria-label="Signaal, startpagina">signaal<span class="brand-dot">.</span></a>
+    <span>PR &amp; marketing voor B2B-adviesbureaus</span>
+  </footer>
+</body>
+</html>
