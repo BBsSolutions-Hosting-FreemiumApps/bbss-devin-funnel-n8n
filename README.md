@@ -6,6 +6,9 @@ bevestiging nadat n8n de intake heeft opgeslagen en HTTP 202 terugstuurt.
 
 ## Online zetten
 
+![Preview](preview.png)
+
+
 1. Publiceer **AI PR & Lead Funnel** in n8n en kopieer de **Production URL**
    uit de node **Intake POST**.
 2. Deploy deze repo op een Node.js-host met **Node.js 22 of hoger**. Er zijn
